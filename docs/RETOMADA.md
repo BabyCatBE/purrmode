@@ -1,39 +1,29 @@
 # Retomada
 
-Atualizado em 12/12/2026. Desenvolvimento pausado na primeira máquina; continua em um servidor Linux (Ubuntu 24.04, x86_64).
+Atualizado em 12/12/2026.
 
 ## Estado real
 
 | Item | Estado |
 |---|---|
 | Plano da V1 aprovado | feito |
-| Código do app de diagnóstico | escrito, **não compilado** |
-| Testes unitários (`DndStopRuleTest`) | escritos, **nunca executados** |
-| APK | não existe |
-| Testes em aparelho e integração Samsung | não testados |
+| App de diagnóstico | compilado; APKs publicados no pre-release `v0.1.0-diag` |
+| Testes unitários (`DndStopRuleTest`) | sem resultado registrado no repositório |
+| Testes em aparelho | [resultados](TESTE-DIAGNOSTICO-RESULTADOS.md): 1–13 e 15 validados (com ressalvas em 12 e 13); 14 e 16 não testados |
+| V1 | não iniciada |
 
-A primeira compilação falhou porque o Compose 1.13.1 exige compileSdk 37.1 ou mais. O `app/build.gradle.kts` foi ajustado para 37.2, mas a compilação seguinte foi interrompida: trate o ajuste como não verificado. Podem aparecer outros erros.
+No aparelho ficou a compilação **debug** (assinatura diferente da release): voltar à release exige desinstalar, o que apaga o áudio escolhido e o registro.
 
-## Preparar o servidor
+## Build
 
-1. JDK 17.
-2. Android SDK command-line tools, com as licenças aceitas, e os pacotes `platform-tools`, `platforms;android-37.2` e `build-tools;36.0.0`.
-3. `local.properties` com `sdk.dir=/caminho/do/sdk` (ou `ANDROID_HOME`).
-4. `./gradlew testDebugUnitTest assembleDebug`
-
-Com pouca RAM, reduza `-Xmx` em `gradle.properties` e use swap. Um servidor ARM64 não serve: o `aapt2` oficial é x86_64.
+JDK 17, Android SDK com `platforms;android-37.2` e `build-tools;36.0.0`; `./gradlew testDebugUnitTest assembleDebug`. O `aapt2` oficial é x86_64.
 
 ## Assinatura
 
-Nenhum APK foi distribuído e nenhuma chave anterior será usada: **gere uma chave nova no servidor**, fora do repositório, aponte `PURRMODE_SIGNING` para o arquivo `.properties` e faça um backup privado. Depois do primeiro APK instalado, a chave não pode mudar.
-
-## Testar sem cabo
-
-O servidor não alcança o aparelho por USB. Publique o APK de diagnóstico como pre-release neste repositório, com SHA-256, e o dono instala pelo navegador do celular. O atualizador dentro do app continua sendo requisito da V1.
+A chave usada no `v0.1.0-diag` não pode mudar nas próximas releases. Ela fica fora do repositório (`PURRMODE_SIGNING`); mantenha um backup privado.
 
 ## Próximos passos
 
-1. Fazer compilar e passar os testes.
-2. Publicar o APK de diagnóstico.
-3. **Portão:** o dono segue `docs/TESTE-DIAGNOSTICO.md`, um teste por vez.
-4. Só então construir a V1 (`docs/PLANO.md`).
+1. **Portão:** o dono aprova os resultados do diagnóstico.
+2. Na V1, tratar o disparo que chega enquanto a `ShortcutActivity` ainda está viva (teste 12).
+3. Só então construir a V1 (`docs/PLANO.md`).
