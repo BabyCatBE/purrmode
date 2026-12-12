@@ -23,8 +23,8 @@ android {
         applicationId = "com.babycatbe.purrmode"
         minSdk = 29
         targetSdk = 37
-        versionCode = 2
-        versionName = "1.0.0"
+        versionCode = 3
+        versionName = "1.0.1"
     }
 
     signingConfigs {
