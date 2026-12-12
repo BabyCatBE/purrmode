@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="static-play-test"
+        android:enabled="true"
+        android:icon="@drawable/ic_launcher"
+        android:shortcutShortLabel="@string/play_static">
+        <intent
+            android:action="com.babycatbe.purrmode.PLAY"
+            android:targetClass="com.babycatbe.purrmode.shortcuts.ShortcutActivity"
+            android:targetPackage="com.babycatbe.purrmode" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="static-stop-all"
+        android:enabled="true"
+        android:icon="@drawable/ic_launcher"
+        android:shortcutShortLabel="@string/stop_all">
+        <intent
+            android:action="com.babycatbe.purrmode.STOP"
+            android:targetClass="com.babycatbe.purrmode.shortcuts.ShortcutActivity"
+            android:targetPackage="com.babycatbe.purrmode" />
+    </shortcut>
+</shortcuts>

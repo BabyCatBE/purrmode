@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">PurrMode</string>
+    <string name="play_static">Play test</string>
+    <string name="stop_all">Stop all</string>
+</resources>
