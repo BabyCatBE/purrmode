@@ -11,8 +11,8 @@ Atualizado em 12/12/2026. Desenvolvimento em um servidor Linux (x86_64), sem ace
 | Testes de unidade (JVM) | 13 testes passando (regra do Não Perturbe, versões, JSON, ids de atalho) |
 | Capturas de tela na JVM | 6 telas renderizadas por teste (Robolectric + Roborazzi), em `app/build/outputs/roborazzi/` |
 | APK de release assinado | gerado com a chave do projeto (certificado `97:4f:0e:7b…`) |
-| Homologação da V1 no aparelho | **NÃO TESTADA** |
-| Atualização de uma versão para a seguinte | **NÃO TESTADA** (precisa de duas releases) |
+| Homologação da V1 no aparelho | **11 de 13 validados** em 12/12/2026 (critério 4 parcial e 8 não testado). Ver [HOMOLOGACAO.md](HOMOLOGACAO.md) |
+| Atualização de uma versão para a seguinte | **VALIDADA**: 1.0.0 → 1.0.1 pelo próprio app, com a ação preservada |
 
 ## Ambiente de build (servidor)
 

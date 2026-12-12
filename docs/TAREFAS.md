@@ -8,8 +8,8 @@
 | 4 | Validar no aparelho (portão) | feito: [resultados](TESTE-DIAGNOSTICO-RESULTADOS.md) |
 | 5 | V1: ações, player, telas, atalhos | código escrito, 13 testes JVM passando |
 | 6 | Atualizador dentro do app + release assinada | código escrito; release publicada |
-| 7 | Homologação dos 13 critérios no aparelho | **pendente** (dono) |
-| 8 | Provar a atualização de versão preservando dados | **pendente** (precisa da 1.0.1) |
+| 7 | Homologação dos 13 critérios no aparelho | feito em 12/12/2026: 11 validados, 1 parcial, 1 não testado — [HOMOLOGACAO.md](HOMOLOGACAO.md) |
+| 8 | Provar a atualização de versão preservando dados | feito: 1.0.0 → 1.0.1 pelo próprio app |
 | 9 | V1.1: alarmes | depois da homologação |
 
 ## Pendências conhecidas
