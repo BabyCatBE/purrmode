@@ -25,7 +25,7 @@ Com pouca RAM, reduza `-Xmx` em `gradle.properties` e use swap. Um servidor ARM6
 
 ## Assinatura
 
-Nenhum APK foi distribuído, então ainda dá para escolher a chave sem quebrar atualizações. Gere uma fora do repositório (ou traga a já criada por canal privado), aponte `PURRMODE_SIGNING` para o arquivo `.properties` e guarde uma cópia. Depois do primeiro APK instalado, a chave não pode mudar.
+Nenhum APK foi distribuído e nenhuma chave anterior será usada: **gere uma chave nova no servidor**, fora do repositório, aponte `PURRMODE_SIGNING` para o arquivo `.properties` e faça um backup privado. Depois do primeiro APK instalado, a chave não pode mudar.
 
 ## Testar sem cabo
 
