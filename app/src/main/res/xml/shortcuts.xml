@@ -1,22 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
-    <shortcut
-        android:shortcutId="static-play-test"
-        android:enabled="true"
-        android:icon="@drawable/ic_launcher"
-        android:shortcutShortLabel="@string/play_static">
-        <intent
-            android:action="com.babycatbe.purrmode.PLAY"
-            android:targetClass="com.babycatbe.purrmode.shortcuts.ShortcutActivity"
-            android:targetPackage="com.babycatbe.purrmode" />
-    </shortcut>
+    <!-- Always present: stops whatever is playing, even when the owner has no action configured yet. -->
     <shortcut
         android:shortcutId="static-stop-all"
         android:enabled="true"
         android:icon="@drawable/ic_launcher"
-        android:shortcutShortLabel="@string/stop_all">
+        android:shortcutShortLabel="@string/stop_all"
+        android:shortcutLongLabel="@string/stop_all">
         <intent
-            android:action="com.babycatbe.purrmode.STOP"
+            android:action="com.babycatbe.purrmode.STOP_ALL"
             android:targetClass="com.babycatbe.purrmode.shortcuts.ShortcutActivity"
             android:targetPackage="com.babycatbe.purrmode" />
     </shortcut>

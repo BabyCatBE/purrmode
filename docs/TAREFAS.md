@@ -2,10 +2,18 @@
 
 | # | Tarefa | Estado |
 |---|---|---|
-| 1 | Projeto e código do app de diagnóstico | compilado (APK publicado) |
+| 1 | Projeto e código do app de diagnóstico | feito (APK publicado em `v0.1.0-diag`) |
 | 2 | README, LICENSE, AGENTS.md, CLAUDE.md, roteiro de testes | feito |
-| 3 | Compilar, testar e publicar o APK de diagnóstico | APK publicado (pre-release `v0.1.0-diag`) |
-| 4 | Validar no aparelho (portão) | [resultados](TESTE-DIAGNOSTICO-RESULTADOS.md) publicados; aguarda aprovação do dono |
-| 5 | V1: ações, player, telas | depende de 4 |
-| 6 | Atualizador e release assinado | depende de 5 |
-| 7 | Homologação nos 13 critérios | depende de 6 |
+| 3 | Compilar, testar e publicar o APK de diagnóstico | feito |
+| 4 | Validar no aparelho (portão) | feito: [resultados](TESTE-DIAGNOSTICO-RESULTADOS.md) |
+| 5 | V1: ações, player, telas, atalhos | código escrito, 13 testes JVM passando |
+| 6 | Atualizador dentro do app + release assinada | código escrito; release publicada |
+| 7 | Homologação dos 13 critérios no aparelho | **pendente** (dono) |
+| 8 | Provar a atualização de versão preservando dados | **pendente** (precisa da 1.0.1) |
+| 9 | V1.1: alarmes | depois da homologação |
+
+## Pendências conhecidas
+
+- Rotas de parada 1 (`quando a rotina terminar`) e 3 (segunda rotina) nunca foram testadas em rotina real.
+- Arquivo inválido ou removido: tratado no código (avisa e bloqueia Testar/Salvar), não testado no aparelho.
+- Atalhos dinâmicos depois de desinstalar e reinstalar: não verificado se rotinas já salvas continuam apontando certo.

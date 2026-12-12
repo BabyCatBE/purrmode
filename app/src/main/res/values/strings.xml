@@ -1,5 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">PurrMode</string>
-    <string name="play_static">Play test</string>
-    <string name="stop_all">Stop all</string>
+
+    <!-- Home -->
+    <string name="home_subtitle">Ações de áudio para os seus Modos e Rotinas</string>
+    <string name="home_empty_title">Nenhuma ação ainda</string>
+    <string name="home_empty_body">Crie uma ação com um áudio do celular e ligue-a a um Modo ou Rotina da Samsung.</string>
+    <string name="action_new">Nova ação</string>
+    <string name="state_idle">Nada tocando</string>
+    <string name="state_playing">Tocando: %1$s</string>
+    <string name="state_error">Erro: %1$s</string>
+    <string name="stop_all">Parar tudo</string>
+    <string name="repeat_badge">Repete</string>
+    <string name="once_badge">Uma vez</string>
+    <string name="timer_badge">%1$d min</string>
+
+    <!-- Editor -->
+    <string name="action_edit">Editar ação</string>
+    <string name="field_name">Nome da ação</string>
+    <string name="field_name_hint">Ex.: Chuva para dormir</string>
+    <string name="field_file">Áudio</string>
+    <string name="field_file_none">Nenhum arquivo escolhido</string>
+    <string name="field_file_missing">Arquivo indisponível. Escolha o arquivo de novo.</string>
+    <string name="file_choose">Escolher arquivo</string>
+    <string name="field_volume">Volume da ação</string>
+    <string name="field_volume_hint">Só vale para este áudio; o volume do celular não muda.</string>
+    <string name="field_repeat">Repetir sem parar</string>
+    <string name="field_repeat_hint_on">Toca até algo parar: o modo, o timer ou o botão Parar.</string>
+    <string name="field_repeat_hint_off">Toca uma vez e para sozinho.</string>
+    <string name="field_timer">Parar sozinho depois de</string>
+    <string name="timer_none">Nunca</string>
+    <string name="test">Testar</string>
+    <string name="stop">Parar</string>
+    <string name="save">Salvar</string>
+    <string name="delete">Excluir</string>
+    <string name="delete_title">Excluir a ação?</string>
+    <string name="delete_body">"%1$s" sai da lista e os atalhos dela deixam de aparecer nos Modos e Rotinas. O arquivo de áudio continua no celular.</string>
+    <string name="cancel">Cancelar</string>
+
+    <!-- Settings -->
+    <string name="settings">Configurações</string>
+    <string name="integration">Integração com a Samsung</string>
+    <string name="log">Registro de eventos</string>
+    <string name="log_clear">Limpar registro</string>
+    <string name="version">Versão %1$s</string>
+    <string name="notifications">Notificações</string>
+    <string name="notifications_needed">Permita as notificações para ter o controle de mídia enquanto o áudio toca.</string>
+    <string name="notifications_granted">Permitidas</string>
+    <string name="permission_allow">Permitir</string>
+    <string name="check_update">Verificar atualização</string>
+    <string name="update_checking">Verificando…</string>
+    <string name="update_found">Versão %1$s disponível</string>
+    <string name="update_up_to_date">Você está na versão mais recente</string>
+    <string name="update_failed">Não foi possível verificar agora</string>
+    <string name="update_download">Baixar e instalar</string>
+    <string name="update_downloading">Baixando…</string>
+    <string name="update_ready">Abrindo o instalador…</string>
+    <string name="update_checksum_failed">O arquivo baixado não confere. Nada foi instalado.</string>
+    <string name="update_install_blocked">Permita a instalação de apps por esta fonte e tente de novo.</string>
+    <string name="update_notes">Novidades</string>
+
+    <!-- Integration guide -->
+    <string name="integration_intro">O PurrMode não cria modos nem rotinas: quem dá o gatilho é o app Modos e Rotinas. Aqui está o caminho para ligar uma ação a um modo.</string>
+    <string name="integration_step_1">Abra Modos e Rotinas e toque no modo que quer usar, ou crie um novo.</string>
+    <string name="integration_step_2">Toque em adicionar ação, escolha Apps e procure PurrMode.</string>
+    <string name="integration_step_3">Escolha "Tocar: nome da ação" para iniciar o áudio.</string>
+    <string name="integration_step_4">Para parar junto com o modo, use uma destas rotas: uma segunda rotina com "Parar tudo"; ou deixe o modo ligar o Não Perturbe, que o PurrMode para quando ele desligar.</string>
+    <string name="integration_note">Teste com o celular bloqueado: o áudio foi feito para tocar com a tela apagada.</string>
+
+    <!-- Shortcut labels -->
+    <string name="shortcut_play_of">Tocar: %1$s</string>
+    <string name="shortcut_stop_of">Parar: %1$s</string>
 </resources>

@@ -4,7 +4,7 @@ Instruções para agentes de código neste repositório. Antes de agir, leia [do
 
 ## Projeto
 
-PurrMode é um app Android (Kotlin, Jetpack Compose, Media3, package `com.babycatbe.purrmode`, minSdk 29) que complementa os Modos e Rotinas da Samsung. Está na etapa de diagnóstico (0.1.0-diag).
+PurrMode é um app Android (Kotlin, Jetpack Compose, Media3, package `com.babycatbe.purrmode`, minSdk 29) que complementa os Modos e Rotinas da Samsung. Versão 1.0.0: ações de áudio, player único em segundo plano, atalhos com ids estáveis e atualização pelo próprio app.
 
 ## Regras técnicas
 
