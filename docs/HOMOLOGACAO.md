@@ -29,6 +29,9 @@ Itens marcados com "JVM" têm teste automatizado além da observação.
 - Rotas de parada 1 (`quando a rotina terminar`) e 3 (segunda rotina): nunca testadas em rotina real; a rota 2 é a comprovada.
 - Sensação de movimento e tempos: revisar com o aparelho na mão, comparando com o desenho em `docs/DESIGN.md`.
 
+**Decisão do dono (12/12/2026):** encerrar a bateria de testes e passar a usar o app no dia a dia, com
+estes itens em aberto. Qualquer falha observada em uso real entra aqui e vira correção, não teste novo.
+
 ## Atualização pelo próprio app
 
 1.0.1 foi publicada e instalada a partir de Configurações → Verificar atualização → Baixar e instalar.
